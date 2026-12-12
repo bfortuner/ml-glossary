@@ -82,8 +82,8 @@ def classify(predictions):
   input  - N element array of predictions between 0 and 1
   output - N element array of 0s (False) and 1s (True)
   '''
-  decision_boundary = np.vectorize(decision_boundary)
-  return decision_boundary(predictions).flatten()
+  classify_probability = np.vectorize(decision_boundary)
+  return classify_probability(predictions).flatten()
 
 
 def train(features, labels, weights, lr, iters):
